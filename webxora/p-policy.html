@@ -1,0 +1,978 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101D32">
+<title>Privacy Policy — Webxora</title>
+
+<style>
+:root {
+  --bg: #F4F7FA;
+  --white: #FFFFFF;
+  --navy: #101D32;
+  --ink: #172438;
+  --body: #526174;
+  --muted: #8793A3;
+  --line: #E8EDF2;
+  --teal: #087C69;
+  --teal-bg: #EFF8F5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont,
+  "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+  padding: 20px 16px 35px;
+}
+
+/* HEADER */
+
+.header {
+  background: linear-gradient(145deg, #101D32, #1C3450);
+  border-radius: 20px;
+  padding: 25px 22px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.header:after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 50%;
+  right: -75px;
+  top: -85px;
+  box-shadow: 0 0 0 25px rgba(255,255,255,.025),
+              0 0 0 50px rgba(255,255,255,.02);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.17);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #70D9C4;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-name {
+  font-size: 17px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.brand-sub {
+  font-size: 11px;
+  color: #AAB9CA;
+}
+
+.header-content {
+  margin-top: 34px;
+  position: relative;
+  z-index: 1;
+}
+
+.header-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #75DCC8;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 30px;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -.7px;
+  margin-bottom: 10px;
+}
+
+.header-desc {
+  font-size: 13px;
+  color: #C5D0DE;
+  max-width: 510px;
+  line-height: 1.7;
+}
+
+.header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,.13);
+  color: #B2C1D1;
+  font-size: 11px;
+}
+
+.header-meta strong {
+  color: white;
+  font-weight: 600;
+}
+
+/* OVERVIEW */
+
+.overview-title {
+  font-size: 16px;
+  font-weight: 750;
+  margin-bottom: 12px;
+}
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 11px;
+  margin-bottom: 27px;
+}
+
+.overview-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 15px;
+  min-width: 0;
+}
+
+.icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--teal-bg);
+  color: var(--teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 11px;
+}
+
+.icon-box svg {
+  width: 19px;
+  height: 19px;
+}
+
+.overview-card h3 {
+  font-size: 13px;
+  font-weight: 750;
+  margin-bottom: 4px;
+}
+
+.overview-card p {
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: var(--body);
+}
+
+/* POLICY */
+
+.section-heading {
+  margin-bottom: 13px;
+}
+
+.section-heading h2 {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.section-heading p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.policy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.policy-item {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  overflow: hidden;
+  transition: border-color .2s;
+}
+
+.policy-item.open {
+  border-color: #B7DCD3;
+}
+
+.policy-toggle {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--ink);
+}
+
+.number {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F1F5F8;
+  border-radius: 9px;
+  color: #64748B;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.policy-item.open .number {
+  background: var(--teal-bg);
+  color: var(--teal);
+}
+
+.toggle-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.toggle-text strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.toggle-text small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.arrow {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #8290A0;
+  transition: transform .25s;
+}
+
+.policy-item.open .arrow {
+  transform: rotate(180deg);
+  color: var(--teal);
+}
+
+.policy-content {
+  display: none;
+  padding: 0 17px 18px 62px;
+  animation: reveal .25s ease;
+}
+
+.policy-item.open .policy-content {
+  display: block;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.policy-content p {
+  font-size: 12.5px;
+  color: var(--body);
+  margin-bottom: 10px;
+}
+
+.policy-content p:last-child {
+  margin-bottom: 0;
+}
+
+.policy-content ul {
+  padding-left: 17px;
+  margin: 8px 0 12px;
+  color: var(--body);
+}
+
+.policy-content li {
+  font-size: 12px;
+  margin-bottom: 7px;
+  padding-left: 3px;
+}
+
+.policy-content strong {
+  color: var(--ink);
+}
+
+/* FOOTER */
+
+.privacy-note {
+  margin-top: 23px;
+  background: #EAF4F1;
+  border: 1px solid #D4E9E2;
+  border-radius: 14px;
+  padding: 17px;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.note-icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: white;
+  color: var(--teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.note-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.privacy-note strong {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.privacy-note p {
+  color: #526A65;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.footer strong {
+  color: #526174;
+}
+
+/* MOBILE */
+
+@media(max-width: 480px) {
+  .container {
+    padding: 14px 12px 28px;
+  }
+
+  .header {
+    padding: 22px 18px;
+    border-radius: 17px;
+  }
+
+  .header-content {
+    margin-top: 28px;
+  }
+
+  .header h1 {
+    font-size: 27px;
+  }
+
+  .overview-grid {
+    gap: 9px;
+  }
+
+  .overview-card {
+    padding: 12px;
+  }
+
+  .policy-toggle {
+    padding: 14px 12px;
+    gap: 10px;
+  }
+
+  .policy-content {
+    padding: 0 13px 16px 56px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *:before, *:after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <div class="brand">
+      <div class="logo">
+        <img
+          src="https://i.ibb.co/mFbYPszP/15f92b4d5ed0.jpg"
+          alt="Webxora"
+          onerror="this.style.display='none';this.parentNode.textContent='W';"
+        >
+      </div>
+
+      <div>
+        <div class="brand-name">Webxora</div>
+        <div class="brand-sub">Privacy &amp; Security</div>
+      </div>
+    </div>
+
+    <div class="header-content">
+
+      <div class="header-label">
+        <span>✦</span> Official Policy
+      </div>
+
+      <h1>Your Privacy Matters.</h1>
+
+      <p class="header-desc">
+        Learn how Webxora handles your information,
+        respects your privacy, and keeps your experience
+        transparent and secure.
+      </p>
+
+      <div class="header-meta">
+        <span>Last Updated: <strong>November 26, 2026</strong></span>
+        <span>Platform: <strong>Webxora</strong></span>
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- OVERVIEW -->
+
+  <section>
+
+    <h2 class="overview-title">Privacy at a glance</h2>
+
+    <div class="overview-grid">
+
+      <div class="overview-card">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.8">
+            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <h3>Privacy First</h3>
+        <p>We aim to handle information responsibly and transparently.</p>
+      </div>
+
+      <div class="overview-card">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="M3 10h18M8 15h3"/>
+          </svg>
+        </div>
+        <h3>Free Access</h3>
+        <p>Advertising may help support our platform and its services.</p>
+      </div>
+
+      <div class="overview-card">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M5 21v-2a7 7 0 0 1 14 0v2"/>
+          </svg>
+        </div>
+        <h3>No Required Account</h3>
+        <p>Browsing the platform does not require mandatory registration.</p>
+      </div>
+
+      <div class="overview-card">
+        <div class="icon-box">
+          <svg viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.8">
+            <path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.72"/>
+            <path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.72-1.72"/>
+          </svg>
+        </div>
+        <h3>Third-Party Services</h3>
+        <p>External services operate under their own privacy policies.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- POLICY SECTIONS -->
+
+  <section>
+
+    <div class="section-heading">
+      <h2>Privacy Policy</h2>
+      <p>Important information about your privacy and our services.</p>
+    </div>
+
+    <div class="policy-list" id="policyList">
+
+      <!-- 01 -->
+
+      <article class="policy-item open">
+
+        <button class="policy-toggle" type="button"
+        aria-expanded="true">
+
+          <span class="number">01</span>
+
+          <span class="toggle-text">
+            <strong>Introduction</strong>
+            <small>About this Privacy Policy</small>
+          </span>
+
+          <svg class="arrow" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+
+        </button>
+
+        <div class="policy-content">
+
+          <p>
+            Welcome to <strong>Webxora</strong>. Your privacy is
+            important to us. This Privacy Policy explains how
+            information may be collected, used, stored, and
+            shared when you access our website and mobile application.
+          </p>
+
+          <p>
+            By using Webxora, you acknowledge that you have
+            read this policy. If you do not agree with its
+            terms, please discontinue using the platform.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 02 -->
+
+      <article class="policy-item">
+
+        <button class="policy-toggle" type="button"
+        aria-expanded="false">
+
+          <span class="number">02</span>
+
+          <span class="toggle-text">
+            <strong>Information We Collect</strong>
+            <small>Data and technical information</small>
+          </span>
+
+          <svg class="arrow" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+
+        </button>
+
+        <div class="policy-content">
+
+          <p>
+            Webxora does not require users to create an account
+            to browse the platform. However, certain technical
+            information may be processed automatically.
+          </p>
+
+          <ul>
+            <li><strong>Device Information:</strong> Device type,
+            operating system, browser type, and application version.</li>
+
+            <li><strong>Technical Information:</strong> IP address,
+            connection information, and basic diagnostic data
+            handled by hosting or security providers.</li>
+
+            <li><strong>Voluntary Information:</strong> Information
+            you choose to submit through optional feedback or
+            suggestion features.</li>
+          </ul>
+
+          <p>
+            The information processed depends on the features
+            you use and the services integrated into Webxora.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 03 -->
+
+      <article class="policy-item">
+
+        <button class="policy-toggle" type="button"
+        aria-expanded="false">
+
+          <span class="number">03</span>
+
+          <span class="toggle-text">
+            <strong>How We Use Information</strong>
+            <small>Purpose of information processing</small>
+          </span>
+
+          <svg class="arrow" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+
+        </button>
+
+        <div class="policy-content">
+
+          <p>
+            Information processed through Webxora may be used
+            for legitimate operational purposes, including:
+          </p>
+
+          <ul>
+            <li>Operating and maintaining the platform.</li>
+            <li>Improving performance and user experience.</li>
+            <li>Identifying technical errors and security issues.</li>
+            <li>Preventing misuse and automated abuse.</li>
+            <li>Reviewing suggestions voluntarily submitted by users.</li>
+          </ul>
+
+          <p>
+            We do not sell personal information to third parties
+            as part of our stated service practices.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 04 -->
+
+      <article class="policy-item">
+
+        <button class="policy-toggle" type="button"
+        aria-expanded="false">
+
+          <span class="number">04</span>
+
+          <span class="toggle-text">
+            <strong>Cookies &amp; Advertising</strong>
+            <small>Cookies and advertising technologies</small>
+          </span>
+
+          <svg class="arrow" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+
+        </button>
+
+        <div class="policy-content">
+
+          <p>
+            Webxora may display advertisements to support
+            platform hosting, maintenance, and development.
+          </p>
+
+          <p>
+            Third-party advertising providers may use cookies,
+            advertising identifiers, or similar technologies
+            to deliver advertisements and measure their performance.
+          </p>
+
+          <ul>
+            <li>Cookies may help remember preferences.</li>
+            <li>Advertising technologies may measure ad impressions.</li>
+            <li>Some providers may offer personalized advertising.</li>
+          </ul>
+
+          <p>
+            You can manage available cookie and advertising
+            preferences through your browser or device settings.
+            Disabling certain technologies may affect some features.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 05 -->
+
+      <article class="policy-item">
+
+        <button class="policy-toggle" type="button"
+        aria-expanded="false">
+
+          <span class="number">05</span>
+
+          <span class="toggle-text">
+            <strong>Third-Party Services</strong>
+            <small>External websites and platforms</small>
+          </span>
+
+          <svg class="arrow" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+
+        </button>
+
+        <div class="policy-content">
+
+          <p>
+            Webxora may provide links to external websites,
+            online tools, and third-party services for your convenience.
+          </p>
+
+          <p>
+            When you visit an external website, its own privacy
+            policy and terms of service apply. Those services
+            may independently collect or process information.
+          </p>
+
+          <p>
+            Webxora does not control the privacy practices,
+            content, security, or availability of external
+            websites. Please review their policies before
+            submitting personal information.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 06 -->
+
+      <article class="policy-item">
+
+        <button class="policy-toggle" type="button"
+        aria-expanded="false">
+
+          <span class="number">06</span>
+
+          <span class="toggle-text">
+            <strong>Data Security &amp; Children's Privacy</strong>
+            <small>Storage, security and age-related privacy</small>
+          </span>
+
+          <svg class="arrow" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+
+        </button>
+
+        <div class="policy-content">
+
+          <p>
+            Webxora uses reasonable technical and organizational
+            measures to help protect information processed
+            through the platform. HTTPS may be used to secure
+            connections where supported.
+          </p>
+
+          <p>
+            Some preferences or temporary data may be stored
+            locally on your device to improve functionality.
+            You can clear local browser data through your
+            device or browser settings.
+          </p>
+
+          <p>
+            No electronic system or internet transmission
+            can be guaranteed to be completely secure.
+          </p>
+
+          <p>
+            Webxora is not specifically directed toward children
+            under 13. We do not knowingly collect personal
+            information from children under 13. If you believe
+            such information has been submitted, please contact
+            the platform administrator.
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- 07 -->
+
+      <article class="policy-item">
+
+        <button class="policy-toggle" type="button"
+        aria-expanded="false">
+
+          <span class="number">07</span>
+
+          <span class="toggle-text">
+            <strong>Policy Updates</strong>
+            <small>Changes to this Privacy Policy</small>
+          </span>
+
+          <svg class="arrow" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+
+        </button>
+
+        <div class="policy-content">
+
+          <p>
+            We may update this Privacy Policy from time to time
+            to reflect changes in our platform, services,
+            technologies, or applicable legal requirements.
+          </p>
+
+          <p>
+            Updated versions will be published on this page
+            with a revised Last Updated date.
+          </p>
+
+          <p>
+            We encourage users to review this page periodically
+            to stay informed about our privacy practices.
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- PRIVACY NOTE -->
+
+  <div class="privacy-note">
+
+    <div class="note-icon">
+      <svg viewBox="0 0 24 24" fill="none"
+      stroke="currentColor" stroke-width="1.8">
+        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+        <path d="m9 12 2 2 4-4"/>
+      </svg>
+    </div>
+
+    <div>
+      <strong>Your privacy is important to us.</strong>
+      <p>
+        We aim to keep our privacy practices clear,
+        transparent, and easy to understand.
+        Thank you for using Webxora.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+    <p><strong>Webxora</strong> · Privacy Policy</p>
+    <p>© 2026 Webxora. All rights reserved.</p>
+  </footer>
+
+</div>
+
+<script>
+(function() {
+
+  var items = document.querySelectorAll('.policy-item');
+
+  items.forEach(function(item) {
+
+    var button = item.querySelector('.policy-toggle');
+
+    button.addEventListener('click', function() {
+
+      var isOpen = item.classList.contains('open');
+
+      // Close other sections
+      items.forEach(function(other) {
+        other.classList.remove('open');
+        other.querySelector('.policy-toggle')
+          .setAttribute('aria-expanded', 'false');
+      });
+
+      // Toggle selected section
+      if (!isOpen) {
+        item.classList.add('open');
+        button.setAttribute('aria-expanded', 'true');
+      }
+
+    });
+
+  });
+
+})();
+</script>
+
+</body>
+</html>
